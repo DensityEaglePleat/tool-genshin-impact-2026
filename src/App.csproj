@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <AssemblyName>tool-genshin-impact-2026</AssemblyName>
+  </PropertyGroup>
+</Project>
+# vcv8-c67c
