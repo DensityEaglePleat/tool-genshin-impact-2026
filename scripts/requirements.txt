@@ -1,0 +1,3 @@
+# runtime pins for tool-genshin-impact-2026 (g3ey-5843aa)
+click>=8,<9
+# gs4p-b368
