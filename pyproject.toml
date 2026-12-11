@@ -1,0 +1,17 @@
+[project]
+name = "tool-genshin-impact-2026"
+version = "0.3.0"
+description = "Sample preset printer for Genshin Impact"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+tool-genshin-impact-2026 = "tool_genshin_impact_2026.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+# jr7v-145d
